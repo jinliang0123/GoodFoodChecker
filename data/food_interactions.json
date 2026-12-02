@@ -1,0 +1,1980 @@
+{
+ "_readme": "食物相剋資料庫的原始資料。用 scripts/build_seed.py 產生 supabase/seed.sql。items 以 slug 互相參照，sources 以 key 參照。可信度：A 官方指引或多項人體研究一致；B 有人體研究或病例但有限；C 動物、體外或機轉推論；D 傳統或民間說法，沒有可靠研究支持。",
+ "sources": [
+  {
+   "key": "fda_grapefruit",
+   "title": "Grapefruit Juice and Some Drugs Don't Mix",
+   "publisher": "U.S. FDA",
+   "source_type": "government",
+   "url": "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix",
+   "published_year": 2021
+  },
+  {
+   "key": "mayo_grapefruit",
+   "title": "Grapefruit: Beware of dangerous medication interactions",
+   "publisher": "Mayo Clinic",
+   "source_type": "guideline",
+   "url": "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/expert-answers/food-and-nutrition/faq-20057918"
+  },
+  {
+   "key": "ods_vitk",
+   "title": "Vitamin K - Health Professional Fact Sheet",
+   "publisher": "NIH Office of Dietary Supplements",
+   "source_type": "government",
+   "url": "https://ods.od.nih.gov/factsheets/VitaminK-HealthProfessional/"
+  },
+  {
+   "key": "statpearls_maoi",
+   "title": "Monoamine Oxidase Inhibitors (MAOI) - StatPearls",
+   "publisher": "NCBI Bookshelf",
+   "source_type": "textbook",
+   "url": "https://www.ncbi.nlm.nih.gov/books/NBK557395/"
+  },
+  {
+   "key": "mayo_maoi",
+   "title": "MAOIs and diet: Is it necessary to restrict tyramine?",
+   "publisher": "Mayo Clinic",
+   "source_type": "guideline",
+   "url": "https://www.mayoclinic.org/diseases-conditions/depression/expert-answers/maois/faq-20058035"
+  },
+  {
+   "key": "nhs_tetra_fq",
+   "title": "Oral tetracycline and fluoroquinolone interactions: reducing antibiotic treatment failure",
+   "publisher": "NHS Scotland Right Decisions",
+   "source_type": "guideline",
+   "url": "https://rightdecisions.scot.nhs.uk/media/2bee2jgi/tetracycline-and-fluoroquinolone-nteractions-reducing-antibiotic-treatment-failure-20230426.pdf",
+   "published_year": 2023
+  },
+  {
+   "key": "medscape_coprine",
+   "title": "Disulfiramlike Mushroom Toxicity",
+   "publisher": "Medscape eMedicine",
+   "source_type": "textbook",
+   "url": "https://www.emedicine.com/emerg/topic455.htm"
+  },
+  {
+   "key": "aafp_gout",
+   "title": "Gout: Rapid Evidence Review",
+   "publisher": "American Family Physician (AAFP)",
+   "source_type": "peer_reviewed",
+   "url": "https://www.aafp.org/pubs/afp/issues/2020/1101/p533.html",
+   "published_year": 2020
+  },
+  {
+   "key": "acr_gout_2020",
+   "title": "2020 American College of Rheumatology Guideline for the Management of Gout",
+   "publisher": "American College of Rheumatology",
+   "source_type": "guideline",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8678356",
+   "published_year": 2020
+  },
+  {
+   "key": "jcp_levothyroxine",
+   "title": "Levothyroxine: issues related to absorption",
+   "publisher": "The Journal of Clinical Psychiatry",
+   "source_type": "peer_reviewed",
+   "url": "https://www.psychiatrist.com/jcp/levothyroxine-psychiatry-issues-related-absorption"
+  },
+  {
+   "key": "tfc_shrimp_vitc",
+   "title": "【錯誤】網傳「蝦 + 維C = 中毒」",
+   "publisher": "台灣事實查核中心",
+   "source_type": "news_factcheck",
+   "url": "https://tfc-taiwan.org.tw/?p=108824"
+  },
+  {
+   "key": "mohw_shrimp_vitc",
+   "title": "衛福部澄清：蝦子與維生素C同食產生砒霜之說",
+   "publisher": "衛生福利部",
+   "source_type": "government",
+   "url": "https://mohw.gov.tw/cp-4259-46590-1.html"
+  },
+  {
+   "key": "ntuh_g6pd",
+   "title": "認識蠶豆症",
+   "publisher": "臺大醫院健康電子報",
+   "source_type": "guideline",
+   "url": "https://epaper.ntuh.gov.tw/health/201304/pdf/認識蠶豆症.pdf",
+   "published_year": 2013
+  },
+  {
+   "key": "mohw_g6pd",
+   "title": "蠶豆症（G6PD 缺乏症）衛教資訊",
+   "publisher": "衛生福利部",
+   "source_type": "government",
+   "url": "https://mohw.gov.tw/cp-5268-69613-1.html"
+  },
+  {
+   "key": "stdaily_persimmon",
+   "title": "大閘蟹配柿子，胃裡竟可能「長石頭」？",
+   "publisher": "科技日報",
+   "source_type": "news_factcheck",
+   "url": "https://www.stdaily.com/web/gdxw/2026-11/18/content_615011.html",
+   "published_year": 2026
+  },
+  {
+   "key": "fda_alcohol_acetaminophen",
+   "title": "Acetaminophen (Information by Drug Class)",
+   "publisher": "U.S. FDA",
+   "source_type": "government",
+   "url": "https://www.fda.gov/drugs/information-drug-class/acetaminophen"
+  },
+  {
+   "key": "niaaa_harmful_interactions",
+   "title": "Harmful Interactions: Mixing Alcohol with Medicines",
+   "publisher": "NIH NIAAA",
+   "source_type": "government",
+   "url": "https://www.niaaa.nih.gov/publications/brochures-and-fact-sheets/harmful-interactions-mixing-alcohol-with-medicines"
+  },
+  {
+   "key": "fda_metronidazole_label",
+   "title": "Alcohol-Medication Interactions: Potentially Dangerous Mixes",
+   "publisher": "NIH NIAAA",
+   "source_type": "government",
+   "url": "https://www.niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/alcohol-medication-interactions-potentially-dangerous-mixes"
+  },
+  {
+   "key": "ods_potassium",
+   "title": "Potassium - Health Professional Fact Sheet",
+   "publisher": "NIH Office of Dietary Supplements",
+   "source_type": "government",
+   "url": "https://ods.od.nih.gov/factsheets/Potassium-HealthProfessional/"
+  },
+  {
+   "key": "ods_iron",
+   "title": "Iron - Health Professional Fact Sheet",
+   "publisher": "NIH Office of Dietary Supplements",
+   "source_type": "government",
+   "url": "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/"
+  },
+  {
+   "key": "ods_calcium",
+   "title": "Calcium - Health Professional Fact Sheet",
+   "publisher": "NIH Office of Dietary Supplements",
+   "source_type": "government",
+   "url": "https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/"
+  },
+  {
+   "key": "nkf_oxalate",
+   "title": "Calcium Oxalate Stones",
+   "publisher": "National Kidney Foundation",
+   "source_type": "guideline",
+   "url": "https://www.kidney.org/kidney-topics/calcium-oxalate-stones"
+  },
+  {
+   "key": "cdc_listeria_pregnancy",
+   "title": "Listeria: Pregnant women",
+   "publisher": "U.S. CDC",
+   "source_type": "government",
+   "url": "https://www.cdc.gov/listeria/risk-groups/pregnant-women.html"
+  },
+  {
+   "key": "fda_mercury_fish",
+   "title": "Advice about Eating Fish",
+   "publisher": "U.S. FDA / EPA",
+   "source_type": "government",
+   "url": "https://www.fda.gov/food/consumers/advice-about-eating-fish"
+  },
+  {
+   "key": "fda_raw_kidney_beans",
+   "title": "Natural Toxins in Food (raw kidney bean lectin)",
+   "publisher": "U.S. FDA",
+   "source_type": "government",
+   "url": "https://www.fda.gov/food/chemical-contaminants-metals-pesticides-food/natural-toxins-food"
+  },
+  {
+   "key": "tfda_potato_solanine",
+   "title": "衛福部新聞：發芽馬鈴薯與龍葵鹼",
+   "publisher": "衛生福利部",
+   "source_type": "government",
+   "url": "https://mohw.gov.tw/cp-2704-86154-1.html",
+   "published_year": 2026
+  },
+  {
+   "key": "harvard_caffeine_alcohol",
+   "title": "Effects of Mixing Alcohol and Caffeine",
+   "publisher": "U.S. CDC",
+   "source_type": "government",
+   "url": "https://www.cdc.gov/alcohol/about-alcohol-use/alcohol-caffeine.html"
+  },
+  {
+   "key": "folk_food_compat_chart",
+   "title": "民間流傳之「食物相剋表」（坊間圖表與網路轉傳）",
+   "publisher": "民間說法",
+   "source_type": "traditional_text",
+   "url": null
+  },
+  {
+   "key": "tfda_myth_food_compat",
+   "title": "菠菜配豆腐會結石？醫指反而是保護身體的聰明吃法",
+   "publisher": "聯合新聞網",
+   "source_type": "news_factcheck",
+   "url": "https://udn.com/news/story/7266/9259363"
+  },
+  {
+   "key": "niddk_stones",
+   "title": "Eating, Diet, & Nutrition for Kidney Stones",
+   "publisher": "NIH NIDDK",
+   "source_type": "government",
+   "url": "https://www.niddk.nih.gov/health-information/urologic-diseases/kidney-stones/eating-diet-nutrition"
+  },
+  {
+   "key": "acog_caffeine",
+   "title": "ACOG Committee Opinion No. 462: Moderate caffeine consumption during pregnancy",
+   "publisher": "American College of Obstetricians and Gynecologists",
+   "source_type": "guideline",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/20664420/",
+   "published_year": 2010
+  },
+  {
+   "key": "edh_myths",
+   "title": "豆漿搭雞蛋營養全白費？維生素C+蝦子如砒霜超毒？看懂3種食物組合錯在哪",
+   "publisher": "早安健康",
+   "source_type": "news_factcheck",
+   "url": "https://edh.tw/articles/7GDa7Yl"
+  },
+  {
+   "key": "tvbs_almanac_myths",
+   "title": "破解農民曆相剋食物！吃菠菜豆腐湯會結石？吃蝦子擠檸檬汁有毒？",
+   "publisher": "TVBS 健康2.0",
+   "source_type": "news_factcheck",
+   "url": "https://health.tvbs.com.tw/nutrition/338308"
+  }
+ ],
+ "items": [
+  {
+   "slug": "grapefruit",
+   "kind": "food",
+   "name_zh": "葡萄柚",
+   "name_en": "Grapefruit",
+   "aliases": [
+    "西柚",
+    "葡萄柚汁"
+   ],
+   "category": "水果",
+   "recognition_labels": [
+    "grapefruit"
+   ]
+  },
+  {
+   "slug": "pomelo",
+   "kind": "food",
+   "name_zh": "柚子",
+   "name_en": "Pomelo",
+   "aliases": [
+    "文旦",
+    "白柚"
+   ],
+   "category": "水果",
+   "recognition_labels": [
+    "pomelo"
+   ]
+  },
+  {
+   "slug": "seville_orange",
+   "kind": "food",
+   "name_zh": "苦橙",
+   "name_en": "Seville orange",
+   "aliases": [
+    "酸橙"
+   ],
+   "category": "水果",
+   "recognition_labels": []
+  },
+  {
+   "slug": "aged_cheese",
+   "kind": "food",
+   "name_zh": "熟成起司",
+   "name_en": "Aged cheese",
+   "aliases": [
+    "陳年乳酪",
+    "切達起司",
+    "藍紋起司",
+    "帕瑪森起司"
+   ],
+   "category": "乳製品",
+   "recognition_labels": [
+    "cheese"
+   ]
+  },
+  {
+   "slug": "cured_meat",
+   "kind": "food",
+   "name_zh": "醃製或發酵肉品",
+   "name_en": "Cured / fermented meat",
+   "aliases": [
+    "臘腸",
+    "義式香腸",
+    "薩拉米",
+    "臘肉"
+   ],
+   "category": "肉類加工品",
+   "recognition_labels": [
+    "salami",
+    "sausage"
+   ]
+  },
+  {
+   "slug": "soy_sauce_fermented",
+   "kind": "food",
+   "name_zh": "發酵豆製品",
+   "name_en": "Fermented soy products",
+   "aliases": [
+    "醬油",
+    "味噌",
+    "臭豆腐",
+    "豆腐乳"
+   ],
+   "category": "調味/豆製品",
+   "recognition_labels": [
+    "soy sauce",
+    "miso"
+   ]
+  },
+  {
+   "slug": "draft_beer",
+   "kind": "food",
+   "name_zh": "生啤酒",
+   "name_en": "Tap / unpasteurized beer",
+   "aliases": [
+    "生啤"
+   ],
+   "category": "酒精飲料",
+   "recognition_labels": [
+    "beer"
+   ]
+  },
+  {
+   "slug": "kimchi",
+   "kind": "food",
+   "name_zh": "泡菜",
+   "name_en": "Kimchi / sauerkraut",
+   "aliases": [
+    "韓式泡菜",
+    "酸菜"
+   ],
+   "category": "發酵蔬菜",
+   "recognition_labels": [
+    "kimchi",
+    "sauerkraut"
+   ]
+  },
+  {
+   "slug": "milk",
+   "kind": "food",
+   "name_zh": "牛奶",
+   "name_en": "Milk",
+   "aliases": [
+    "鮮奶",
+    "乳製品",
+    "優格",
+    "優酪乳"
+   ],
+   "category": "乳製品",
+   "recognition_labels": [
+    "milk",
+    "yogurt"
+   ]
+  },
+  {
+   "slug": "spinach",
+   "kind": "food",
+   "name_zh": "菠菜",
+   "name_en": "Spinach",
+   "aliases": [],
+   "category": "蔬菜",
+   "recognition_labels": [
+    "spinach"
+   ]
+  },
+  {
+   "slug": "kale",
+   "kind": "food",
+   "name_zh": "羽衣甘藍",
+   "name_en": "Kale",
+   "aliases": [
+    "芥藍"
+   ],
+   "category": "蔬菜",
+   "recognition_labels": [
+    "kale"
+   ]
+  },
+  {
+   "slug": "broccoli",
+   "kind": "food",
+   "name_zh": "花椰菜",
+   "name_en": "Broccoli",
+   "aliases": [
+    "青花菜",
+    "綠花椰"
+   ],
+   "category": "蔬菜",
+   "recognition_labels": [
+    "broccoli"
+   ]
+  },
+  {
+   "slug": "natto",
+   "kind": "food",
+   "name_zh": "納豆",
+   "name_en": "Natto",
+   "aliases": [],
+   "category": "豆製品",
+   "recognition_labels": [
+    "natto"
+   ]
+  },
+  {
+   "slug": "tofu",
+   "kind": "food",
+   "name_zh": "豆腐",
+   "name_en": "Tofu",
+   "aliases": [
+    "板豆腐",
+    "嫩豆腐"
+   ],
+   "category": "豆製品",
+   "recognition_labels": [
+    "tofu"
+   ]
+  },
+  {
+   "slug": "shrimp",
+   "kind": "food",
+   "name_zh": "蝦子",
+   "name_en": "Shrimp",
+   "aliases": [
+    "蝦",
+    "草蝦",
+    "白蝦",
+    "龍蝦"
+   ],
+   "category": "海鮮",
+   "recognition_labels": [
+    "shrimp",
+    "prawn",
+    "lobster"
+   ]
+  },
+  {
+   "slug": "crab",
+   "kind": "food",
+   "name_zh": "螃蟹",
+   "name_en": "Crab",
+   "aliases": [
+    "蟹",
+    "大閘蟹"
+   ],
+   "category": "海鮮",
+   "recognition_labels": [
+    "crab"
+   ]
+  },
+  {
+   "slug": "persimmon",
+   "kind": "food",
+   "name_zh": "柿子",
+   "name_en": "Persimmon",
+   "aliases": [
+    "柿餅",
+    "甜柿",
+    "澀柿"
+   ],
+   "category": "水果",
+   "recognition_labels": [
+    "persimmon"
+   ]
+  },
+  {
+   "slug": "fava_bean",
+   "kind": "food",
+   "name_zh": "蠶豆",
+   "name_en": "Fava bean",
+   "aliases": [
+    "胡豆",
+    "蠶豆酥"
+   ],
+   "category": "豆類",
+   "recognition_labels": [
+    "fava bean",
+    "broad bean"
+   ]
+  },
+  {
+   "slug": "ink_cap_mushroom",
+   "kind": "food",
+   "name_zh": "墨汁鬼傘",
+   "name_en": "Common ink cap mushroom",
+   "aliases": [
+    "鬼傘菇",
+    "墨汁菇"
+   ],
+   "category": "菇類（野生）",
+   "recognition_labels": [
+    "ink cap mushroom"
+   ]
+  },
+  {
+   "slug": "alcohol",
+   "kind": "food",
+   "name_zh": "酒精飲料",
+   "name_en": "Alcoholic beverages",
+   "aliases": [
+    "酒",
+    "啤酒",
+    "紅酒",
+    "白酒",
+    "高粱",
+    "威士忌",
+    "燒酒雞",
+    "薑母鴨（含酒）"
+   ],
+   "category": "酒精飲料",
+   "recognition_labels": [
+    "wine",
+    "beer",
+    "liquor"
+   ]
+  },
+  {
+   "slug": "coffee",
+   "kind": "food",
+   "name_zh": "咖啡",
+   "name_en": "Coffee",
+   "aliases": [
+    "美式",
+    "拿鐵"
+   ],
+   "category": "飲料",
+   "recognition_labels": [
+    "coffee"
+   ]
+  },
+  {
+   "slug": "energy_drink",
+   "kind": "food",
+   "name_zh": "能量飲料",
+   "name_en": "Energy drink",
+   "aliases": [
+    "提神飲料",
+    "蠻牛",
+    "紅牛"
+   ],
+   "category": "飲料",
+   "recognition_labels": [
+    "energy drink"
+   ]
+  },
+  {
+   "slug": "soy_milk",
+   "kind": "food",
+   "name_zh": "豆漿",
+   "name_en": "Soy milk",
+   "aliases": [
+    "豆奶"
+   ],
+   "category": "飲料",
+   "recognition_labels": [
+    "soy milk"
+   ]
+  },
+  {
+   "slug": "tea",
+   "kind": "food",
+   "name_zh": "茶",
+   "name_en": "Tea",
+   "aliases": [
+    "綠茶",
+    "紅茶",
+    "烏龍茶"
+   ],
+   "category": "飲料",
+   "recognition_labels": [
+    "tea"
+   ]
+  },
+  {
+   "slug": "banana",
+   "kind": "food",
+   "name_zh": "香蕉",
+   "name_en": "Banana",
+   "aliases": [],
+   "category": "水果",
+   "recognition_labels": [
+    "banana"
+   ]
+  },
+  {
+   "slug": "salt_substitute",
+   "kind": "food",
+   "name_zh": "低鈉鹽",
+   "name_en": "Salt substitute (KCl)",
+   "aliases": [
+    "代鹽",
+    "薄鹽"
+   ],
+   "category": "調味品",
+   "recognition_labels": []
+  },
+  {
+   "slug": "organ_meat",
+   "kind": "food",
+   "name_zh": "內臟",
+   "name_en": "Organ meats",
+   "aliases": [
+    "豬肝",
+    "雞肝",
+    "腰子",
+    "豬腦"
+   ],
+   "category": "肉類",
+   "recognition_labels": [
+    "liver"
+   ]
+  },
+  {
+   "slug": "anchovy_sardine",
+   "kind": "food",
+   "name_zh": "小魚乾與沙丁魚",
+   "name_en": "Anchovies / sardines",
+   "aliases": [
+    "丁香魚",
+    "魩仔魚乾",
+    "鯷魚"
+   ],
+   "category": "海鮮",
+   "recognition_labels": [
+    "sardine",
+    "anchovy"
+   ]
+  },
+  {
+   "slug": "shellfish",
+   "kind": "food",
+   "name_zh": "貝類",
+   "name_en": "Shellfish",
+   "aliases": [
+    "蛤蜊",
+    "牡蠣",
+    "蚵仔",
+    "干貝",
+    "淡菜"
+   ],
+   "category": "海鮮",
+   "recognition_labels": [
+    "oyster",
+    "clam",
+    "mussel",
+    "scallop"
+   ]
+  },
+  {
+   "slug": "hotpot_broth",
+   "kind": "food",
+   "name_zh": "火鍋湯底（久煮）",
+   "name_en": "Long-simmered hotpot broth",
+   "aliases": [
+    "大骨湯",
+    "肉湯"
+   ],
+   "category": "湯品",
+   "recognition_labels": [
+    "hot pot",
+    "broth"
+   ]
+  },
+  {
+   "slug": "sugary_drink",
+   "kind": "food",
+   "name_zh": "含糖飲料",
+   "name_en": "Sugar-sweetened beverages",
+   "aliases": [
+    "汽水",
+    "果汁",
+    "手搖飲"
+   ],
+   "category": "飲料",
+   "recognition_labels": [
+    "soda",
+    "juice",
+    "bubble tea"
+   ]
+  },
+  {
+   "slug": "raw_kidney_bean",
+   "kind": "food",
+   "name_zh": "生或未煮熟的紅腰豆",
+   "name_en": "Raw / undercooked red kidney beans",
+   "aliases": [
+    "腰豆",
+    "四季豆（未熟）"
+   ],
+   "category": "豆類",
+   "recognition_labels": [
+    "kidney beans"
+   ]
+  },
+  {
+   "slug": "sprouted_potato",
+   "kind": "food",
+   "name_zh": "發芽或變綠的馬鈴薯",
+   "name_en": "Sprouted / green potato",
+   "aliases": [
+    "發芽馬鈴薯",
+    "綠皮馬鈴薯"
+   ],
+   "category": "根莖類",
+   "recognition_labels": [
+    "potato"
+   ]
+  },
+  {
+   "slug": "soft_cheese_unpasteurized",
+   "kind": "food",
+   "name_zh": "未殺菌軟質起司",
+   "name_en": "Unpasteurized soft cheese",
+   "aliases": [
+    "布里起司",
+    "卡門貝爾"
+   ],
+   "category": "乳製品",
+   "recognition_labels": [
+    "brie",
+    "camembert"
+   ]
+  },
+  {
+   "slug": "sashimi",
+   "kind": "food",
+   "name_zh": "生魚片與生食海鮮",
+   "name_en": "Raw fish / seafood",
+   "aliases": [
+    "壽司",
+    "生蠔"
+   ],
+   "category": "海鮮",
+   "recognition_labels": [
+    "sashimi",
+    "sushi",
+    "raw oyster"
+   ]
+  },
+  {
+   "slug": "high_mercury_fish",
+   "kind": "food",
+   "name_zh": "高汞大型魚",
+   "name_en": "High-mercury fish",
+   "aliases": [
+    "鯊魚",
+    "旗魚",
+    "劍旗魚",
+    "大目鮪",
+    "馬頭魚"
+   ],
+   "category": "海鮮",
+   "recognition_labels": [
+    "swordfish",
+    "shark",
+    "tuna steak"
+   ]
+  },
+  {
+   "slug": "egg",
+   "kind": "food",
+   "name_zh": "雞蛋",
+   "name_en": "Egg",
+   "aliases": [
+    "蛋"
+   ],
+   "category": "蛋類",
+   "recognition_labels": [
+    "egg",
+    "fried egg",
+    "boiled egg"
+   ]
+  },
+  {
+   "slug": "chocolate",
+   "kind": "food",
+   "name_zh": "巧克力",
+   "name_en": "Chocolate",
+   "aliases": [],
+   "category": "甜點",
+   "recognition_labels": [
+    "chocolate"
+   ]
+  },
+  {
+   "slug": "furanocoumarin",
+   "kind": "component",
+   "name_zh": "呋喃香豆素",
+   "name_en": "Furanocoumarins",
+   "category": "植物化合物",
+   "description": "抑制腸道 CYP3A4 酵素，使部分藥物血中濃度升高，效果可持續 24 小時以上。"
+  },
+  {
+   "slug": "tyramine",
+   "kind": "component",
+   "name_zh": "酪胺",
+   "name_en": "Tyramine",
+   "category": "生物胺",
+   "description": "發酵、熟成、放置過久的蛋白質食物中含量高，會讓血壓上升。"
+  },
+  {
+   "slug": "vitamin_k",
+   "kind": "component",
+   "name_zh": "維生素 K",
+   "name_en": "Vitamin K",
+   "category": "維生素",
+   "description": "凝血因子所需，會抵消 warfarin 的抗凝血作用。"
+  },
+  {
+   "slug": "calcium",
+   "kind": "component",
+   "name_zh": "鈣",
+   "name_en": "Calcium",
+   "category": "礦物質"
+  },
+  {
+   "slug": "oxalate",
+   "kind": "component",
+   "name_zh": "草酸",
+   "name_en": "Oxalate",
+   "category": "有機酸",
+   "description": "可與鈣結合；高草酸飲食與草酸鈣腎結石有關。"
+  },
+  {
+   "slug": "purine",
+   "kind": "component",
+   "name_zh": "普林",
+   "name_en": "Purine",
+   "category": "含氮化合物",
+   "description": "代謝成尿酸，攝取過多可能誘發痛風。"
+  },
+  {
+   "slug": "tannin",
+   "kind": "component",
+   "name_zh": "單寧酸",
+   "name_en": "Tannins",
+   "category": "多酚",
+   "description": "澀柿中的可溶性單寧在胃酸下會凝結，大量空腹食用可能形成胃柿石。"
+  },
+  {
+   "slug": "caffeine",
+   "kind": "component",
+   "name_zh": "咖啡因",
+   "name_en": "Caffeine",
+   "category": "生物鹼"
+  },
+  {
+   "slug": "potassium",
+   "kind": "component",
+   "name_zh": "鉀",
+   "name_en": "Potassium",
+   "category": "礦物質"
+  },
+  {
+   "slug": "vicine",
+   "kind": "component",
+   "name_zh": "蠶豆嘧啶（蠶豆毒素）",
+   "name_en": "Vicine / convicine",
+   "category": "糖苷",
+   "description": "對 G6PD 缺乏者會造成溶血。"
+  },
+  {
+   "slug": "coprine",
+   "kind": "component",
+   "name_zh": "鬼傘素",
+   "name_en": "Coprine",
+   "category": "胺基酸衍生物",
+   "description": "抑制乙醛去氫酶，喝酒後產生類似戒酒藥的反應。"
+  },
+  {
+   "slug": "arsenic_pentavalent",
+   "kind": "component",
+   "name_zh": "五價砷（有機砷）",
+   "name_en": "Pentavalent (organic) arsenic",
+   "category": "元素",
+   "description": "海鮮中多為低毒性的有機砷。"
+  },
+  {
+   "slug": "vitamin_c",
+   "kind": "component",
+   "name_zh": "維生素 C",
+   "name_en": "Vitamin C",
+   "aliases": [
+    "維他命C"
+   ],
+   "category": "維生素"
+  },
+  {
+   "slug": "non_heme_iron",
+   "kind": "component",
+   "name_zh": "非血基質鐵",
+   "name_en": "Non-heme iron",
+   "category": "礦物質"
+  },
+  {
+   "slug": "fructose",
+   "kind": "component",
+   "name_zh": "果糖",
+   "name_en": "Fructose",
+   "category": "糖類"
+  },
+  {
+   "slug": "phytohaemagglutinin",
+   "kind": "component",
+   "name_zh": "植物血球凝集素",
+   "name_en": "Phytohaemagglutinin",
+   "category": "凝集素",
+   "description": "生豆中的毒素，煮沸 10 分鐘以上可破壞。"
+  },
+  {
+   "slug": "solanine",
+   "kind": "component",
+   "name_zh": "龍葵鹼",
+   "name_en": "Solanine",
+   "category": "生物鹼",
+   "description": "耐熱，烹煮無法完全去除。"
+  },
+  {
+   "slug": "listeria",
+   "kind": "component",
+   "name_zh": "李斯特菌",
+   "name_en": "Listeria monocytogenes",
+   "category": "病原菌"
+  },
+  {
+   "slug": "methylmercury",
+   "kind": "component",
+   "name_zh": "甲基汞",
+   "name_en": "Methylmercury",
+   "category": "重金屬"
+  },
+  {
+   "slug": "drug_statin_cyp3a4",
+   "kind": "drug",
+   "name_zh": "部分降血脂藥（simvastatin、atorvastatin、lovastatin）",
+   "name_en": "CYP3A4-metabolized statins",
+   "aliases": [
+    "他汀",
+    "降膽固醇藥"
+   ],
+   "category": "降血脂藥"
+  },
+  {
+   "slug": "drug_ccb_felodipine",
+   "kind": "drug",
+   "name_zh": "部分降血壓藥（felodipine、nifedipine）",
+   "name_en": "Dihydropyridine calcium channel blockers",
+   "aliases": [
+    "鈣離子阻斷劑"
+   ],
+   "category": "降血壓藥"
+  },
+  {
+   "slug": "drug_immunosuppressant",
+   "kind": "drug",
+   "name_zh": "抗排斥藥（cyclosporine、tacrolimus）",
+   "name_en": "Calcineurin inhibitors",
+   "category": "免疫抑制劑"
+  },
+  {
+   "slug": "drug_warfarin",
+   "kind": "drug",
+   "name_zh": "抗凝血劑 warfarin（可化凝、華法林）",
+   "name_en": "Warfarin",
+   "aliases": [
+    "華法林",
+    "可化凝",
+    "Coumadin"
+   ],
+   "category": "抗凝血劑"
+  },
+  {
+   "slug": "drug_maoi",
+   "kind": "drug",
+   "name_zh": "單胺氧化酶抑制劑（MAOI）",
+   "name_en": "Monoamine oxidase inhibitors",
+   "aliases": [
+    "phenelzine",
+    "tranylcypromine",
+    "selegiline",
+    "linezolid"
+   ],
+   "category": "抗憂鬱/抗巴金森藥"
+  },
+  {
+   "slug": "drug_tetracycline_fq",
+   "kind": "drug",
+   "name_zh": "四環黴素類與氟喹諾酮類抗生素",
+   "name_en": "Tetracyclines / fluoroquinolones",
+   "aliases": [
+    "doxycycline",
+    "minocycline",
+    "ciprofloxacin",
+    "levofloxacin"
+   ],
+   "category": "抗生素"
+  },
+  {
+   "slug": "drug_levothyroxine",
+   "kind": "drug",
+   "name_zh": "甲狀腺素 levothyroxine（昂特欣）",
+   "name_en": "Levothyroxine",
+   "aliases": [
+    "昂特欣",
+    "Eltroxin",
+    "Synthroid"
+   ],
+   "category": "甲狀腺藥"
+  },
+  {
+   "slug": "drug_metronidazole",
+   "kind": "drug",
+   "name_zh": "滅滴靈 metronidazole",
+   "name_en": "Metronidazole",
+   "aliases": [
+    "Flagyl"
+   ],
+   "category": "抗生素/抗原蟲藥"
+  },
+  {
+   "slug": "drug_acetaminophen",
+   "kind": "drug",
+   "name_zh": "乙醯胺酚（普拿疼）",
+   "name_en": "Acetaminophen / paracetamol",
+   "aliases": [
+    "普拿疼",
+    "Panadol",
+    "Tylenol"
+   ],
+   "category": "止痛退燒藥"
+  },
+  {
+   "slug": "drug_sedative",
+   "kind": "drug",
+   "name_zh": "安眠鎮靜藥、抗組織胺",
+   "name_en": "Sedatives / hypnotics / sedating antihistamines",
+   "aliases": [
+    "安眠藥",
+    "benzodiazepine",
+    "zolpidem",
+    "感冒藥"
+   ],
+   "category": "中樞神經抑制劑"
+  },
+  {
+   "slug": "drug_ace_arb_ksparing",
+   "kind": "drug",
+   "name_zh": "ACEI/ARB 降壓藥與保鉀利尿劑",
+   "name_en": "ACE inhibitors / ARBs / potassium-sparing diuretics",
+   "aliases": [
+    "spironolactone",
+    "lisinopril",
+    "losartan"
+   ],
+   "category": "降血壓藥"
+  },
+  {
+   "slug": "cond_gout",
+   "kind": "condition",
+   "name_zh": "痛風、高尿酸",
+   "name_en": "Gout / hyperuricemia",
+   "aliases": [
+    "關節紅腫熱痛",
+    "尿酸高"
+   ],
+   "category": "代謝疾病"
+  },
+  {
+   "slug": "cond_g6pd",
+   "kind": "condition",
+   "name_zh": "蠶豆症（G6PD 缺乏症）",
+   "name_en": "G6PD deficiency",
+   "category": "遺傳疾病"
+  },
+  {
+   "slug": "cond_kidney_stone",
+   "kind": "condition",
+   "name_zh": "草酸鈣腎結石病史",
+   "name_en": "Calcium oxalate kidney stones",
+   "aliases": [
+    "腎結石",
+    "腰痛血尿"
+   ],
+   "category": "泌尿疾病"
+  },
+  {
+   "slug": "cond_ckd",
+   "kind": "condition",
+   "name_zh": "慢性腎臟病",
+   "name_en": "Chronic kidney disease",
+   "category": "腎臟疾病"
+  },
+  {
+   "slug": "cond_pregnancy",
+   "kind": "condition",
+   "name_zh": "懷孕",
+   "name_en": "Pregnancy",
+   "aliases": [
+    "孕婦",
+    "備孕"
+   ],
+   "category": "特殊族群"
+  },
+  {
+   "slug": "cond_iron_deficiency",
+   "kind": "condition",
+   "name_zh": "缺鐵性貧血",
+   "name_en": "Iron-deficiency anemia",
+   "aliases": [
+    "貧血",
+    "頭暈疲倦"
+   ],
+   "category": "血液"
+  },
+  {
+   "slug": "cond_gastric_surgery",
+   "kind": "condition",
+   "name_zh": "胃部手術後或胃排空慢",
+   "name_en": "Post-gastric surgery / gastroparesis",
+   "category": "消化系統"
+  }
+ ],
+ "item_components": [
+  {
+   "food": "grapefruit",
+   "component": "furanocoumarin",
+   "amount_level": "high"
+  },
+  {
+   "food": "pomelo",
+   "component": "furanocoumarin",
+   "amount_level": "high"
+  },
+  {
+   "food": "seville_orange",
+   "component": "furanocoumarin",
+   "amount_level": "high"
+  },
+  {
+   "food": "aged_cheese",
+   "component": "tyramine",
+   "amount_level": "high"
+  },
+  {
+   "food": "cured_meat",
+   "component": "tyramine",
+   "amount_level": "high"
+  },
+  {
+   "food": "soy_sauce_fermented",
+   "component": "tyramine",
+   "amount_level": "high"
+  },
+  {
+   "food": "draft_beer",
+   "component": "tyramine",
+   "amount_level": "high"
+  },
+  {
+   "food": "kimchi",
+   "component": "tyramine",
+   "amount_level": "medium"
+  },
+  {
+   "food": "spinach",
+   "component": "vitamin_k",
+   "amount_level": "high"
+  },
+  {
+   "food": "kale",
+   "component": "vitamin_k",
+   "amount_level": "high"
+  },
+  {
+   "food": "broccoli",
+   "component": "vitamin_k",
+   "amount_level": "medium"
+  },
+  {
+   "food": "natto",
+   "component": "vitamin_k",
+   "amount_level": "high",
+   "note": "含大量維生素 K2"
+  },
+  {
+   "food": "spinach",
+   "component": "oxalate",
+   "amount_level": "high"
+  },
+  {
+   "food": "tofu",
+   "component": "calcium",
+   "amount_level": "high",
+   "note": "以鈣鹽凝固的板豆腐"
+  },
+  {
+   "food": "milk",
+   "component": "calcium",
+   "amount_level": "high"
+  },
+  {
+   "food": "shrimp",
+   "component": "arsenic_pentavalent",
+   "amount_level": "low"
+  },
+  {
+   "food": "persimmon",
+   "component": "tannin",
+   "amount_level": "high",
+   "note": "未熟或澀柿含量最高"
+  },
+  {
+   "food": "fava_bean",
+   "component": "vicine",
+   "amount_level": "high"
+  },
+  {
+   "food": "ink_cap_mushroom",
+   "component": "coprine",
+   "amount_level": "high"
+  },
+  {
+   "food": "coffee",
+   "component": "caffeine",
+   "amount_level": "high"
+  },
+  {
+   "food": "energy_drink",
+   "component": "caffeine",
+   "amount_level": "high"
+  },
+  {
+   "food": "tea",
+   "component": "caffeine",
+   "amount_level": "medium"
+  },
+  {
+   "food": "tea",
+   "component": "tannin",
+   "amount_level": "medium"
+  },
+  {
+   "food": "banana",
+   "component": "potassium",
+   "amount_level": "high"
+  },
+  {
+   "food": "salt_substitute",
+   "component": "potassium",
+   "amount_level": "high"
+  },
+  {
+   "food": "organ_meat",
+   "component": "purine",
+   "amount_level": "high"
+  },
+  {
+   "food": "anchovy_sardine",
+   "component": "purine",
+   "amount_level": "high"
+  },
+  {
+   "food": "shellfish",
+   "component": "purine",
+   "amount_level": "high"
+  },
+  {
+   "food": "shrimp",
+   "component": "purine",
+   "amount_level": "medium"
+  },
+  {
+   "food": "hotpot_broth",
+   "component": "purine",
+   "amount_level": "high"
+  },
+  {
+   "food": "draft_beer",
+   "component": "purine",
+   "amount_level": "medium"
+  },
+  {
+   "food": "sugary_drink",
+   "component": "fructose",
+   "amount_level": "high"
+  },
+  {
+   "food": "spinach",
+   "component": "non_heme_iron",
+   "amount_level": "medium"
+  },
+  {
+   "food": "raw_kidney_bean",
+   "component": "phytohaemagglutinin",
+   "amount_level": "high"
+  },
+  {
+   "food": "sprouted_potato",
+   "component": "solanine",
+   "amount_level": "high"
+  },
+  {
+   "food": "soft_cheese_unpasteurized",
+   "component": "listeria",
+   "amount_level": "medium"
+  },
+  {
+   "food": "sashimi",
+   "component": "listeria",
+   "amount_level": "low"
+  },
+  {
+   "food": "high_mercury_fish",
+   "component": "methylmercury",
+   "amount_level": "high"
+  },
+  {
+   "food": "soy_milk",
+   "component": "calcium",
+   "amount_level": "low",
+   "note": "加鈣豆漿含量較高"
+  },
+  {
+   "food": "chocolate",
+   "component": "oxalate",
+   "amount_level": "medium"
+  },
+  {
+   "food": "chocolate",
+   "component": "caffeine",
+   "amount_level": "low"
+  }
+ ],
+ "interactions": [
+  {
+   "a": "furanocoumarin",
+   "b": "drug_statin_cyp3a4",
+   "origin": "evidence_based",
+   "verdict": "confirmed",
+   "evidence_level": "A",
+   "severity": "high",
+   "action": "avoid",
+   "effect_zh": "藥物血中濃度可升高數倍，增加肌肉痠痛、橫紋肌溶解的風險。",
+   "mechanism_zh": "呋喃香豆素不可逆地抑制腸道 CYP3A4 酵素，藥物被代謝的量減少。",
+   "advice_zh": "服用這類藥物期間不要吃葡萄柚、柚子、苦橙或其果汁。分開時間吃也無效，因為酵素抑制會持續 24 小時以上。可改吃柳橙、橘子等。若想吃，請先問醫師是否能換成不受影響的藥（如 pravastatin、rosuvastatin）。",
+   "affected_groups": [
+    "服用 simvastatin、atorvastatin、lovastatin 者"
+   ],
+   "sources": [
+    "fda_grapefruit",
+    "mayo_grapefruit"
+   ]
+  },
+  {
+   "a": "furanocoumarin",
+   "b": "drug_ccb_felodipine",
+   "origin": "evidence_based",
+   "verdict": "confirmed",
+   "evidence_level": "A",
+   "severity": "high",
+   "action": "avoid",
+   "effect_zh": "降壓效果過強，可能頭暈、低血壓、心跳加快。",
+   "mechanism_zh": "抑制 CYP3A4，felodipine 等藥物的生體可用率大幅上升。",
+   "advice_zh": "服藥期間避免葡萄柚和柚子類，包括中秋節的文旦。",
+   "affected_groups": [
+    "服用 felodipine、nifedipine 等降壓藥者"
+   ],
+   "sources": [
+    "fda_grapefruit",
+    "mayo_grapefruit"
+   ]
+  },
+  {
+   "a": "furanocoumarin",
+   "b": "drug_immunosuppressant",
+   "origin": "evidence_based",
+   "verdict": "confirmed",
+   "evidence_level": "A",
+   "severity": "critical",
+   "action": "avoid",
+   "effect_zh": "藥物濃度不穩定，可能造成腎毒性或排斥反應。",
+   "mechanism_zh": "抑制 CYP3A4 與 P-glycoprotein。",
+   "advice_zh": "器官移植後服用抗排斥藥者，完全避免葡萄柚與柚子類。",
+   "affected_groups": [
+    "器官移植者"
+   ],
+   "sources": [
+    "fda_grapefruit"
+   ]
+  },
+  {
+   "a": "tyramine",
+   "b": "drug_maoi",
+   "origin": "evidence_based",
+   "verdict": "confirmed",
+   "evidence_level": "A",
+   "severity": "critical",
+   "action": "avoid",
+   "effect_zh": "可能引發高血壓危象：劇烈頭痛、心悸、血壓急升，嚴重時中風。",
+   "mechanism_zh": "MAOI 阻斷酪胺分解，酪胺促使大量正腎上腺素釋放。",
+   "advice_zh": "服藥期間及停藥後 2 週內，避免熟成起司、臘腸、發酵豆製品、生啤酒、放置過久的剩菜。新鮮食物一般可安全食用。",
+   "affected_groups": [
+    "服用 MAOI 者",
+    "使用 linezolid 抗生素者"
+   ],
+   "sources": [
+    "statpearls_maoi",
+    "mayo_maoi"
+   ]
+  },
+  {
+   "a": "vitamin_k",
+   "b": "drug_warfarin",
+   "origin": "evidence_based",
+   "verdict": "confirmed",
+   "evidence_level": "A",
+   "severity": "high",
+   "action": "monitor",
+   "effect_zh": "維生素 K 攝取量突然改變，會讓抗凝血效果（INR）忽高忽低：吃太多可能形成血栓，突然不吃可能出血。",
+   "mechanism_zh": "warfarin 透過拮抗維生素 K 發揮作用。",
+   "advice_zh": "不需要完全不吃深綠色蔬菜，重點是每天的量保持穩定。納豆含量極高，建議避免。改變飲食習慣前先告訴醫師並監測 INR。",
+   "affected_groups": [
+    "服用 warfarin 者"
+   ],
+   "sources": [
+    "ods_vitk"
+   ]
+  },
+  {
+   "a": "calcium",
+   "b": "drug_tetracycline_fq",
+   "origin": "evidence_based",
+   "verdict": "confirmed",
+   "evidence_level": "A",
+   "severity": "moderate",
+   "action": "separate_timing",
+   "min_gap_hours": 2,
+   "effect_zh": "抗生素吸收大減，可能治療失敗。",
+   "mechanism_zh": "鈣、鎂、鐵等多價金屬離子與藥物螯合，形成不易吸收的複合物。",
+   "advice_zh": "牛奶、優格、加鈣豆漿、鈣片要與抗生素間隔至少 2 小時（服藥前 2 小時或服藥後 4 至 6 小時，依藥品說明）。",
+   "affected_groups": [
+    "服用 doxycycline、ciprofloxacin 等抗生素者"
+   ],
+   "sources": [
+    "nhs_tetra_fq",
+    "ods_calcium"
+   ]
+  },
+  {
+   "a": "coffee",
+   "b": "drug_levothyroxine",
+   "origin": "evidence_based",
+   "verdict": "confirmed",
+   "evidence_level": "B",
+   "severity": "moderate",
+   "action": "separate_timing",
+   "min_gap_hours": 0.5,
+   "effect_zh": "甲狀腺素吸收減少，可能控制不佳。",
+   "mechanism_zh": "咖啡會影響藥物在腸道的溶解與吸收。",
+   "advice_zh": "空腹以白開水服藥，至少 30 至 60 分鐘後再喝咖啡或吃早餐。",
+   "affected_groups": [
+    "甲狀腺功能低下服藥者"
+   ],
+   "sources": [
+    "jcp_levothyroxine"
+   ]
+  },
+  {
+   "a": "calcium",
+   "b": "drug_levothyroxine",
+   "origin": "evidence_based",
+   "verdict": "confirmed",
+   "evidence_level": "A",
+   "severity": "moderate",
+   "action": "separate_timing",
+   "min_gap_hours": 4,
+   "effect_zh": "甲狀腺素吸收減少。",
+   "mechanism_zh": "鈣與藥物在腸道結合。",
+   "advice_zh": "鈣片、鐵劑、高鈣食物與甲狀腺素間隔約 4 小時。",
+   "affected_groups": [
+    "甲狀腺功能低下服藥者"
+   ],
+   "sources": [
+    "jcp_levothyroxine",
+    "ods_calcium"
+   ]
+  },
+  {
+   "a": "soy_milk",
+   "b": "drug_levothyroxine",
+   "origin": "evidence_based",
+   "verdict": "partially_true",
+   "evidence_level": "B",
+   "severity": "low",
+   "action": "separate_timing",
+   "min_gap_hours": 4,
+   "effect_zh": "大豆製品可能降低甲狀腺素吸收。",
+   "mechanism_zh": "大豆蛋白與加鈣成分可能在腸道結合藥物。",
+   "advice_zh": "可以喝豆漿，但和服藥時間分開，且每天習慣保持一致，方便醫師調整劑量。",
+   "affected_groups": [
+    "甲狀腺功能低下服藥者"
+   ],
+   "sources": [
+    "jcp_levothyroxine"
+   ]
+  },
+  {
+   "a": "alcohol",
+   "b": "drug_metronidazole",
+   "origin": "evidence_based",
+   "verdict": "partially_true",
+   "evidence_level": "B",
+   "severity": "high",
+   "action": "avoid",
+   "effect_zh": "可能出現臉紅、噁心嘔吐、心悸、頭痛（類戒酒藥反應）。",
+   "mechanism_zh": "仿單警告；機轉與發生率仍有爭議，但官方仍建議避免。",
+   "advice_zh": "服藥期間及停藥後至少 3 天不要喝酒，也避免含酒料理如燒酒雞、薑母鴨。",
+   "affected_groups": [
+    "服用 metronidazole 者"
+   ],
+   "sources": [
+    "fda_metronidazole_label",
+    "niaaa_harmful_interactions"
+   ]
+  },
+  {
+   "a": "alcohol",
+   "b": "drug_acetaminophen",
+   "origin": "evidence_based",
+   "verdict": "confirmed",
+   "evidence_level": "A",
+   "severity": "high",
+   "action": "limit",
+   "effect_zh": "增加肝臟損傷風險。",
+   "mechanism_zh": "酒精誘導 CYP2E1，產生更多有毒代謝物 NAPQI，長期飲酒者肝臟解毒能力下降。",
+   "advice_zh": "每天喝 3 杯以上酒精飲料的人，使用普拿疼前先問醫師或藥師，且不要超過每日最大劑量。",
+   "affected_groups": [
+    "經常飲酒者"
+   ],
+   "sources": [
+    "fda_alcohol_acetaminophen",
+    "niaaa_harmful_interactions"
+   ]
+  },
+  {
+   "a": "alcohol",
+   "b": "drug_sedative",
+   "origin": "evidence_based",
+   "verdict": "confirmed",
+   "evidence_level": "A",
+   "severity": "critical",
+   "action": "avoid",
+   "effect_zh": "過度嗜睡、呼吸抑制，嚴重時致命。",
+   "mechanism_zh": "兩者都是中樞神經抑制劑，作用相加。",
+   "advice_zh": "服用安眠藥、鎮靜劑、會想睡的感冒藥時不要喝酒。",
+   "affected_groups": [
+    "服用安眠藥或鎮靜藥者"
+   ],
+   "sources": [
+    "niaaa_harmful_interactions"
+   ]
+  },
+  {
+   "a": "alcohol",
+   "b": "coprine",
+   "origin": "evidence_based",
+   "verdict": "confirmed",
+   "evidence_level": "B",
+   "severity": "high",
+   "action": "avoid",
+   "min_gap_hours": 72,
+   "effect_zh": "吃墨汁鬼傘後喝酒，會臉紅、心悸、噁心嘔吐、血壓下降。",
+   "mechanism_zh": "鬼傘素抑制乙醛去氫酶，乙醛在體內堆積。",
+   "advice_zh": "不要採食野生菇類。若吃了鬼傘類菇，前後 3 天都不要喝酒。",
+   "affected_groups": [
+    "採食野菇者"
+   ],
+   "sources": [
+    "medscape_coprine"
+   ]
+  },
+  {
+   "a": "alcohol",
+   "b": "caffeine",
+   "origin": "evidence_based",
+   "verdict": "confirmed",
+   "evidence_level": "B",
+   "severity": "moderate",
+   "action": "avoid",
+   "effect_zh": "咖啡因掩蓋醉意，讓人誤以為清醒而喝更多，增加酒駕與意外風險。",
+   "mechanism_zh": "咖啡因不會加速酒精代謝，只會降低主觀醉意。",
+   "advice_zh": "不要用能量飲料或咖啡調酒，喝酒後也不要靠咖啡「醒酒」再開車。",
+   "affected_groups": [
+    "年輕族群",
+    "聚會飲酒者"
+   ],
+   "sources": [
+    "harvard_caffeine_alcohol"
+   ]
+  },
+  {
+   "a": "potassium",
+   "b": "drug_ace_arb_ksparing",
+   "origin": "evidence_based",
+   "verdict": "confirmed",
+   "evidence_level": "A",
+   "severity": "high",
+   "action": "monitor",
+   "effect_zh": "血鉀過高，可能心律不整。",
+   "mechanism_zh": "這些藥物減少腎臟排鉀，再攝取大量鉀容易累積。",
+   "advice_zh": "一般飲食的香蕉、蔬果通常可以吃；要注意的是低鈉鹽（含氯化鉀）和鉀補充劑，腎功能不佳者尤其要先問醫師。",
+   "affected_groups": [
+    "服用 ACEI/ARB 或保鉀利尿劑者",
+    "腎功能不佳者"
+   ],
+   "sources": [
+    "ods_potassium"
+   ]
+  },
+  {
+   "a": "tea",
+   "b": "non_heme_iron",
+   "origin": "evidence_based",
+   "verdict": "confirmed",
+   "evidence_level": "B",
+   "severity": "low",
+   "action": "separate_timing",
+   "min_gap_hours": 1,
+   "effect_zh": "降低植物性食物中鐵的吸收。",
+   "mechanism_zh": "茶的多酚與單寧會與非血基質鐵結合。",
+   "advice_zh": "缺鐵的人飯後 1 小時再喝茶或咖啡；吃富含維生素 C 的水果可以幫助鐵吸收。對一般人影響不大。",
+   "affected_groups": [
+    "缺鐵性貧血者",
+    "素食者"
+   ],
+   "sources": [
+    "ods_iron"
+   ]
+  },
+  {
+   "a": "purine",
+   "b": "alcohol",
+   "origin": "evidence_based",
+   "verdict": "confirmed",
+   "evidence_level": "A",
+   "severity": "moderate",
+   "action": "limit",
+   "effect_zh": "痛風患者同時大量攝取高普林食物和酒，尿酸升高，容易誘發急性痛風發作。",
+   "mechanism_zh": "普林代謝成尿酸；酒精增加尿酸生成並減少排泄。啤酒本身也含普林。",
+   "advice_zh": "痛風或尿酸高者，吃海鮮、內臟、火鍋時不要配啤酒，並多喝水。",
+   "affected_groups": [
+    "痛風患者",
+    "高尿酸者"
+   ],
+   "sources": [
+    "acr_gout_2020",
+    "aafp_gout"
+   ]
+  },
+  {
+   "a": "shrimp",
+   "b": "vitamin_c",
+   "origin": "traditional",
+   "verdict": "debunked",
+   "evidence_level": "D",
+   "severity": "none",
+   "action": "ok",
+   "effect_zh": "網傳「蝦子加維他命 C 會變成砒霜」。",
+   "mechanism_zh": "蝦中的砷主要是低毒性的有機砷，含量極低，要吃上百公斤的蝦才可能達到中毒量，維生素 C 也不會讓它轉成大量砒霜。",
+   "advice_zh": "可以放心一起吃。真正要注意的是對甲殼類過敏，以及痛風患者控制份量。",
+   "affected_groups": [],
+   "sources": [
+    "tfc_shrimp_vitc",
+    "mohw_shrimp_vitc",
+    "tvbs_almanac_myths"
+   ]
+  },
+  {
+   "a": "crab",
+   "b": "persimmon",
+   "origin": "traditional",
+   "verdict": "partially_true",
+   "evidence_level": "C",
+   "severity": "low",
+   "action": "limit",
+   "effect_zh": "傳說螃蟹配柿子會中毒。實際上不會中毒，但大量吃澀柿（尤其空腹或配高蛋白食物）可能形成胃柿石，引起腹痛或腸阻塞。",
+   "mechanism_zh": "澀柿中的可溶性單寧在胃酸中與蛋白質凝結。",
+   "advice_zh": "柿子不要空腹吃、一次不超過 1 到 2 顆、去皮吃；吃螃蟹時不必刻意避開柿子，但別同時大量吃。胃部手術過的人要特別小心。",
+   "affected_groups": [
+    "胃部手術後",
+    "胃排空慢者"
+   ],
+   "sources": [
+    "stdaily_persimmon",
+    "folk_food_compat_chart"
+   ]
+  },
+  {
+   "a": "spinach",
+   "b": "tofu",
+   "origin": "traditional",
+   "verdict": "debunked",
+   "evidence_level": "D",
+   "severity": "none",
+   "action": "ok",
+   "effect_zh": "傳說菠菜配豆腐會得結石。",
+   "mechanism_zh": "草酸在腸道與鈣結合後隨糞便排出，反而減少草酸被吸收進入腎臟；腎結石風險較高的是單獨大量吃高草酸食物。",
+   "advice_zh": "可以一起吃。也可以先把菠菜汆燙去掉部分草酸。腎結石病史者應整體控制草酸並攝取足夠的鈣。",
+   "affected_groups": [],
+   "sources": [
+    "nkf_oxalate",
+    "niddk_stones",
+    "tfda_myth_food_compat",
+    "tvbs_almanac_myths"
+   ]
+  },
+  {
+   "a": "milk",
+   "b": "oxalate",
+   "origin": "traditional",
+   "verdict": "debunked",
+   "evidence_level": "D",
+   "severity": "none",
+   "action": "ok",
+   "effect_zh": "傳說牛奶配高草酸蔬菜（如菠菜、巧克力）會結石。",
+   "mechanism_zh": "同上，鈣與草酸在腸道結合後排出，反而降低草酸吸收。",
+   "advice_zh": "可以一起吃。",
+   "affected_groups": [],
+   "sources": [
+    "nkf_oxalate",
+    "niddk_stones"
+   ]
+  },
+  {
+   "a": "soy_milk",
+   "b": "egg",
+   "origin": "traditional",
+   "verdict": "debunked",
+   "evidence_level": "D",
+   "severity": "none",
+   "action": "ok",
+   "effect_zh": "傳說豆漿配雞蛋會讓營養流失。",
+   "mechanism_zh": "生黃豆的胰蛋白酶抑制劑在豆漿煮沸後已被破壞，不影響蛋白質吸收。",
+   "advice_zh": "豆漿煮熟後可以放心配雞蛋，是常見的優質早餐。",
+   "affected_groups": [],
+   "sources": [
+    "edh_myths"
+   ]
+  },
+  {
+   "a": "milk",
+   "b": "banana",
+   "origin": "traditional",
+   "verdict": "debunked",
+   "evidence_level": "D",
+   "severity": "none",
+   "action": "ok",
+   "effect_zh": "傳說牛奶配香蕉會拉肚子或中毒。",
+   "mechanism_zh": "沒有已知的有害交互作用；有些人拉肚子是乳糖不耐。",
+   "advice_zh": "可以一起吃。乳糖不耐者改用無乳糖牛奶或優格。",
+   "affected_groups": [],
+   "sources": [
+    "tvbs_almanac_myths",
+    "folk_food_compat_chart"
+   ]
+  },
+  {
+   "a": "persimmon",
+   "b": "milk",
+   "origin": "traditional",
+   "verdict": "partially_true",
+   "evidence_level": "C",
+   "severity": "low",
+   "action": "limit",
+   "effect_zh": "傳說柿子配牛奶會中毒；實際上不會中毒，但大量澀柿配高蛋白飲品可能增加胃柿石機會。",
+   "mechanism_zh": "單寧與蛋白質凝結。",
+   "advice_zh": "選熟透的甜柿、去皮、少量吃，就不必擔心。",
+   "affected_groups": [
+    "胃部手術後"
+   ],
+   "sources": [
+    "stdaily_persimmon"
+   ]
+  }
+ ],
+ "single_food_hazards": [
+  {
+   "a": "raw_kidney_bean",
+   "b": "phytohaemagglutinin",
+   "origin": "evidence_based",
+   "verdict": "confirmed",
+   "evidence_level": "A",
+   "severity": "high",
+   "action": "avoid",
+   "effect_zh": "生或沒煮熟的紅腰豆，吃幾顆就可能在 1 至 3 小時內劇烈嘔吐、腹瀉。",
+   "mechanism_zh": "植物血球凝集素刺激腸道。低溫慢燉（未達沸點）反而可能讓毒性增加。",
+   "advice_zh": "先泡水 5 小時以上，換水後大火煮沸至少 10 分鐘再慢燉。",
+   "affected_groups": [],
+   "sources": [
+    "fda_raw_kidney_beans"
+   ]
+  },
+  {
+   "a": "sprouted_potato",
+   "b": "solanine",
+   "origin": "evidence_based",
+   "verdict": "confirmed",
+   "evidence_level": "A",
+   "severity": "high",
+   "action": "avoid",
+   "effect_zh": "可能噁心、嘔吐、腹痛、頭暈。",
+   "mechanism_zh": "龍葵鹼耐熱，烹煮無法破壞。",
+   "advice_zh": "大面積發芽或變綠的馬鈴薯整顆丟掉；小範圍可深挖去除芽眼和綠皮。",
+   "affected_groups": [],
+   "sources": [
+    "tfda_potato_solanine"
+   ]
+  }
+ ],
+ "condition_advice": [
+  {
+   "condition": "cond_gout",
+   "target": "purine",
+   "action": "limit",
+   "evidence_level": "A",
+   "source": "acr_gout_2020",
+   "reason_zh": "普林代謝成尿酸，動物性高普林食物會增加痛風發作機會。",
+   "advice_zh": "少吃內臟、小魚乾、貝類、濃肉湯與火鍋湯；蔬菜類的普林影響較小。"
+  },
+  {
+   "condition": "cond_gout",
+   "target": "alcohol",
+   "action": "limit",
+   "evidence_level": "A",
+   "source": "acr_gout_2020",
+   "reason_zh": "酒精（特別是啤酒）提高尿酸。",
+   "advice_zh": "限制飲酒，急性發作期間完全不喝。"
+  },
+  {
+   "condition": "cond_gout",
+   "target": "fructose",
+   "action": "limit",
+   "evidence_level": "A",
+   "source": "acr_gout_2020",
+   "reason_zh": "高果糖糖漿飲料會增加尿酸生成。",
+   "advice_zh": "少喝含糖飲料與果汁，改喝白開水。"
+  },
+  {
+   "condition": "cond_gout",
+   "target": "milk",
+   "action": "prefer",
+   "evidence_level": "B",
+   "source": "aafp_gout",
+   "reason_zh": "低脂乳製品與較低的痛風風險相關。",
+   "advice_zh": "可以每天適量攝取低脂牛奶或優格。"
+  },
+  {
+   "condition": "cond_g6pd",
+   "target": "fava_bean",
+   "action": "avoid",
+   "evidence_level": "A",
+   "source": "mohw_g6pd",
+   "reason_zh": "蠶豆會造成急性溶血：臉色蒼白、茶色尿、黃疸。",
+   "advice_zh": "終身避免蠶豆及蠶豆製品（蠶豆酥、部分豆瓣醬需看成分），也避免樟腦丸、紫藥水。"
+  },
+  {
+   "condition": "cond_kidney_stone",
+   "target": "oxalate",
+   "action": "limit",
+   "evidence_level": "A",
+   "source": "niddk_stones",
+   "reason_zh": "高草酸飲食會增加草酸鈣結石。",
+   "advice_zh": "菠菜、巧克力、堅果適量；高草酸食物和含鈣食物一起吃，並每天喝足夠的水。"
+  },
+  {
+   "condition": "cond_kidney_stone",
+   "target": "calcium",
+   "action": "prefer",
+   "evidence_level": "A",
+   "source": "niddk_stones",
+   "reason_zh": "飲食中的鈣不足反而讓更多草酸被吸收。",
+   "advice_zh": "不要刻意不吃含鈣食物，從飲食攝取足量的鈣。"
+  },
+  {
+   "condition": "cond_ckd",
+   "target": "potassium",
+   "action": "monitor",
+   "evidence_level": "A",
+   "source": "ods_potassium",
+   "reason_zh": "腎功能下降時鉀排不出去，可能高血鉀。",
+   "advice_zh": "依抽血結果調整；避免低鈉鹽（代鹽）、蔬菜先汆燙去鉀，份量請與營養師討論。"
+  },
+  {
+   "condition": "cond_pregnancy",
+   "target": "listeria",
+   "action": "avoid",
+   "evidence_level": "A",
+   "source": "cdc_listeria_pregnancy",
+   "reason_zh": "孕婦感染李斯特菌的機率高，可能造成流產或新生兒感染。",
+   "advice_zh": "避免未殺菌乳製品、生魚片、冷的即食肉品；熱狗與熟食加熱到冒煙再吃。"
+  },
+  {
+   "condition": "cond_pregnancy",
+   "target": "methylmercury",
+   "action": "avoid",
+   "evidence_level": "A",
+   "source": "fda_mercury_fish",
+   "reason_zh": "甲基汞會影響胎兒神經發育。",
+   "advice_zh": "避免鯊魚、旗魚、劍旗魚等大型魚；鮭魚、鯖魚、秋刀魚等低汞魚每週可吃 2 至 3 份。"
+  },
+  {
+   "condition": "cond_pregnancy",
+   "target": "alcohol",
+   "action": "avoid",
+   "evidence_level": "A",
+   "source": "niaaa_harmful_interactions",
+   "reason_zh": "沒有已知的安全飲酒量，酒精可能造成胎兒酒精症候群。",
+   "advice_zh": "懷孕期間完全不喝酒，含酒料理也要注意。"
+  },
+  {
+   "condition": "cond_pregnancy",
+   "target": "caffeine",
+   "action": "limit",
+   "evidence_level": "B",
+   "source": "acog_caffeine",
+   "reason_zh": "高劑量咖啡因與胎兒體重偏低相關。",
+   "advice_zh": "每天咖啡因不超過 200 毫克（約一杯中杯美式）。"
+  },
+  {
+   "condition": "cond_iron_deficiency",
+   "target": "vitamin_c",
+   "action": "prefer",
+   "evidence_level": "A",
+   "source": "ods_iron",
+   "reason_zh": "維生素 C 能提高植物性鐵的吸收。",
+   "advice_zh": "吃深綠色蔬菜、豆類時搭配芭樂、柑橘等水果。"
+  },
+  {
+   "condition": "cond_iron_deficiency",
+   "target": "tea",
+   "action": "separate_timing",
+   "evidence_level": "B",
+   "source": "ods_iron",
+   "reason_zh": "茶的多酚會降低鐵吸收。",
+   "advice_zh": "飯後 1 小時再喝茶或咖啡。"
+  },
+  {
+   "condition": "cond_gastric_surgery",
+   "target": "persimmon",
+   "action": "avoid",
+   "evidence_level": "B",
+   "source": "stdaily_persimmon",
+   "reason_zh": "胃部手術後的人形成胃柿石的風險較高。",
+   "advice_zh": "避免大量吃柿子，尤其是澀柿和柿餅。"
+  }
+ ]
+}
